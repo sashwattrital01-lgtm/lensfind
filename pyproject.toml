@@ -1,0 +1,44 @@
+[project]
+name = "lensfind"
+version = "0.1.0"
+description = "Offline content-based image retrieval over a verified CC0 Met Museum gallery"
+readme = "README.md"
+authors = [
+    { name = "LensFind", email = "lensfind@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.169.1",
+    "numpy>=2.4.6",
+    "onnxruntime>=1.32.0",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "python-multipart>=0.0.37",
+    "requests>=2.34.2",
+    "uvicorn>=0.58.0",
+]
+
+[dependency-groups]
+dev = [
+    "httpx>=0.29.0",
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]
+
+[project.scripts]
+lensfind = "lensfind.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "lf-e54226945136",
+  "package_version": "0.1.0",
+  "source_name": "The Metropolitan Museum of Art Open Access",
+  "license": "CC0 1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "total_objects": 144,
+  "gallery_count": 102,
+  "query_count": 42,
+  "class_order": [
+    "ceramics",
+    "botanical",
+    "landscape",
+    "textiles",
+    "timepieces",
+    "instruments"
+  ],
+  "model_ids": [
+    "neural",
+    "color_texture",
+    "color_hist"
+  ],
+  "neural_model_card": {
+    "model_id": "mobilenet_v3_large_emb_fp16",
+    "family": "MobileNetV3-Large",
+    "source_package": "torchvision",
+    "source_weights": "MobileNet_V3_Large_Weights.IMAGENET1K_V2",
+    "license": "BSD-3-Clause",
+    "license_url": "https://github.com/pytorch/vision/blob/main/LICENSE",
+    "quantization": "fp16_onnx_io_fp32",
+    "onnx_filename": "mobilenet_v3_large_emb_fp16.onnx",
+    "onnx_sha256": "2810e8cd78a24c9c4dc822a078c6dbe61295189d0c4e039d7e1945bc1c01cbc2",
+    "onnx_bytes": 5969532,
+    "input_name": "image",
+    "output_name": "embedding",
+    "input_shape": [
+      1,
+      3,
+      224,
+      224
+    ],
+    "embedding_dim": 960,
+    "preprocessing": {
+      "resize_mode": "pad_square",
+      "pad_fill_rgb": [
+        245,
+        243,
+        239
+      ],
+      "image_size": 224,
+      "mean": [
+        0.485,
+        0.456,
+        0.406
+      ],
+      "std": [
+        0.229,
+        0.224,
+        0.225
+      ]
+    },
+    "notes": "Pretrained MobileNetV3-Large feature trunk (MobileNet_V3_Large_Weights.IMAGENET1K_V2) with the ImageNet classification head removed. Outputs L2-normalized 960-d visual embeddings. Parity cosine vs PyTorch fp32 reference on dummy tensor: 0.999977."
+  },
+  "embedding_dims": {
+    "neural": 960,
+    "color_texture": 448,
+    "color_hist": 256
+  },
+  "artifact_sha256": {
+    "manifest.json": "3e0453aad9014a3a6bb35d95c01c94587dd18477e5bf907a3b8560b60277e382",
+    "eda.json": "dd8e80a60204f95db55b58b887fee800249ffe6202d6323618b074e3cdea1f92",
+    "evaluation.json": "e5b7deaf262fb9782c7d2917ddeec9457c6f01b8f39368822d5e5f3c6802550f",
+    "embeddings.npz": "992f6f017144a0dc2b63d739bb4137949a3eb729683c282a492d320ef7306e7f",
+    "models/model_card.json": "4204c0c449204e4cbf752621234accd4526d505433d6109947af94aa91e88fc6",
+    "models/mobilenet_v3_large_emb_fp16.onnx": "2810e8cd78a24c9c4dc822a078c6dbe61295189d0c4e039d7e1945bc1c01cbc2"
+  },
+  "thumbnail_tree_sha256": "0a8f89c694581b03b101f39f3162f4e77bdb3aa55569201f1c13efef5573375a",
+  "split_seed": 42,
+  "relevance_definition": "Binary semantic relevance: a gallery item is relevant to a query iff both share the same curated semantic_class (ceramics, botanical, landscape, textiles, timepieces, or instruments)."
+}

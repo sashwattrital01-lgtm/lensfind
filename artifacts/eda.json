@@ -1,0 +1,295 @@
+{
+  "cohort": {
+    "source_name": "The Metropolitan Museum of Art Open Access",
+    "license": "CC0 1.0",
+    "total_objects": 144,
+    "gallery_count": 102,
+    "query_count": 42,
+    "n_classes": 6,
+    "total_thumbnail_bytes": 1532112,
+    "avg_thumbnail_bytes": 10639.7
+  },
+  "quality_checks": {
+    "all_public_domain_cc0": true,
+    "non_cc0_ids": [],
+    "unique_object_ids": true,
+    "unique_accession_numbers": true,
+    "unique_thumbnail_sha256": true,
+    "unique_source_urls": true,
+    "split_object_id_overlap": 0,
+    "near_dup_dhash_threshold": 6,
+    "min_cross_split_dhash_distance": 9,
+    "min_within_split_dhash_distance": 8,
+    "cross_split_near_duplicates": [],
+    "within_split_near_duplicates": [],
+    "max_cross_split_neural_cosine": 0.9656,
+    "top_cross_split_neural_pairs": [
+      {
+        "query_id": 504254,
+        "gallery_id": 504401,
+        "query_class": "instruments",
+        "gallery_class": "instruments",
+        "neural_cosine": 0.9656
+      },
+      {
+        "query_id": 504254,
+        "gallery_id": 500905,
+        "query_class": "instruments",
+        "gallery_class": "instruments",
+        "neural_cosine": 0.932
+      },
+      {
+        "query_id": 503057,
+        "gallery_id": 505737,
+        "query_class": "instruments",
+        "gallery_class": "instruments",
+        "neural_cosine": 0.899
+      },
+      {
+        "query_id": 504254,
+        "gallery_id": 503008,
+        "query_class": "instruments",
+        "gallery_class": "instruments",
+        "neural_cosine": 0.8804
+      },
+      {
+        "query_id": 388415,
+        "gallery_id": 388416,
+        "query_class": "botanical",
+        "gallery_class": "botanical",
+        "neural_cosine": 0.8661
+      }
+    ]
+  },
+  "missingness": {
+    "unknown_artist_count": 39,
+    "unknown_date_count": 2,
+    "unspecified_culture_count": 98,
+    "empty_tags_count": 66
+  },
+  "visual_distributions": {
+    "width_px": {
+      "min": 144.0,
+      "p10": 208.3,
+      "median": 256.0,
+      "mean": 265.8819,
+      "p90": 320.0,
+      "max": 320.0,
+      "std": 49.3263
+    },
+    "height_px": {
+      "min": 150.0,
+      "p10": 222.3,
+      "median": 320.0,
+      "mean": 295.2014,
+      "p90": 320.0,
+      "max": 320.0,
+      "std": 45.1441
+    },
+    "aspect_ratio": {
+      "min": 0.45,
+      "p10": 0.6509,
+      "median": 0.8,
+      "mean": 0.9505,
+      "p90": 1.4395,
+      "max": 2.1333,
+      "std": 0.3485
+    },
+    "file_bytes": {
+      "min": 2606.0,
+      "p10": 4229.2,
+      "median": 8935.0,
+      "mean": 10639.6667,
+      "p90": 20067.6,
+      "max": 39702.0,
+      "std": 6531.5345
+    },
+    "brightness_mean": {
+      "min": 0.0652,
+      "p10": 0.3829,
+      "median": 0.5806,
+      "mean": 0.5707,
+      "p90": 0.7879,
+      "max": 0.9346,
+      "std": 0.1633
+    },
+    "saturation_mean": {
+      "min": 0.0,
+      "p10": 0.0516,
+      "median": 0.1596,
+      "mean": 0.1912,
+      "p90": 0.3612,
+      "max": 0.6574,
+      "std": 0.1329
+    },
+    "orientation_counts": {
+      "portrait": 87,
+      "square": 20,
+      "landscape": 37
+    }
+  },
+  "class_profiles": {
+    "ceramics": {
+      "total": 24,
+      "gallery": 17,
+      "query": 7,
+      "brightness_mean": 0.5106,
+      "saturation_mean": 0.0841,
+      "aspect_ratio_mean": 0.8332,
+      "top_departments": {
+        "European Sculpture and Decorative Arts": 12,
+        "The American Wing": 9,
+        "Asian Art": 2
+      },
+      "sample_palette": [
+        "#888989",
+        "#d0d0d2",
+        "#1c1412"
+      ]
+    },
+    "botanical": {
+      "total": 24,
+      "gallery": 17,
+      "query": 7,
+      "brightness_mean": 0.6672,
+      "saturation_mean": 0.1979,
+      "aspect_ratio_mean": 0.8854,
+      "top_departments": {
+        "Drawings and Prints": 14,
+        "European Paintings": 4,
+        "The American Wing": 3
+      },
+      "sample_palette": [
+        "#efe6d8",
+        "#586450",
+        "#434e48"
+      ]
+    },
+    "landscape": {
+      "total": 24,
+      "gallery": 17,
+      "query": 7,
+      "brightness_mean": 0.4904,
+      "saturation_mean": 0.2836,
+      "aspect_ratio_mean": 1.3854,
+      "top_departments": {
+        "European Paintings": 19,
+        "Drawings and Prints": 2,
+        "The American Wing": 1
+      },
+      "sample_palette": [
+        "#554831",
+        "#3d3125",
+        "#7c7256"
+      ]
+    },
+    "textiles": {
+      "total": 24,
+      "gallery": 17,
+      "query": 7,
+      "brightness_mean": 0.565,
+      "saturation_mean": 0.3284,
+      "aspect_ratio_mean": 0.8962,
+      "top_departments": {
+        "Islamic Art": 17,
+        "Medieval Art": 6,
+        "European Sculpture and Decorative Arts": 1
+      },
+      "sample_palette": [
+        "#c5c5cd",
+        "#a9a8b1",
+        "#945855"
+      ]
+    },
+    "timepieces": {
+      "total": 24,
+      "gallery": 17,
+      "query": 7,
+      "brightness_mean": 0.5502,
+      "saturation_mean": 0.1457,
+      "aspect_ratio_mean": 0.9654,
+      "top_departments": {
+        "European Sculpture and Decorative Arts": 24
+      },
+      "sample_palette": [
+        "#939292",
+        "#8f8e8d",
+        "#7b736b"
+      ]
+    },
+    "instruments": {
+      "total": 24,
+      "gallery": 17,
+      "query": 7,
+      "brightness_mean": 0.6407,
+      "saturation_mean": 0.1073,
+      "aspect_ratio_mean": 0.7373,
+      "top_departments": {
+        "Musical Instruments": 24
+      },
+      "sample_palette": [
+        "#9e9e9f",
+        "#b9b9b9",
+        "#cdcdce"
+      ]
+    }
+  },
+  "department_counts": {
+    "European Sculpture and Decorative Arts": 37,
+    "Musical Instruments": 24,
+    "European Paintings": 23,
+    "Islamic Art": 20,
+    "Drawings and Prints": 16,
+    "The American Wing": 13,
+    "Medieval Art": 6,
+    "Asian Art": 4,
+    "Robert Lehman Collection": 1
+  },
+  "culture_counts_top12": {
+    "Unspecified": 98,
+    "American": 18,
+    "Italian": 7,
+    "French": 4,
+    "China": 2,
+    "Japan": 2,
+    "Italian (Cremona)": 2,
+    "Spanish": 2,
+    "German": 2,
+    "Spanish or Italian (?)": 1,
+    "Egyptian": 1,
+    "Melanesian (New Ireland, Papua New Guinean)": 1
+  },
+  "century_counts": {
+    "1": 1,
+    "11": 1,
+    "14": 4,
+    "15": 3,
+    "16": 9,
+    "17": 29,
+    "18": 43,
+    "19": 47,
+    "20": 7
+  },
+  "top_tags": {
+    "Flowers": 30,
+    "Landscapes": 24,
+    "Leaves": 9,
+    "Birds": 9,
+    "Plants": 5,
+    "Rivers": 5,
+    "Roses": 4,
+    "Still Life": 4,
+    "Trees": 3,
+    "Mountains": 3,
+    "Boats": 3,
+    "Vases": 3,
+    "Tulips": 3,
+    "Botany": 2,
+    "Buildings": 2,
+    "Insects": 2,
+    "Cows": 2,
+    "Villages": 2,
+    "Clouds": 2,
+    "Butterflies": 2
+  }
+}
