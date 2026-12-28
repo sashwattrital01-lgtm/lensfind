@@ -16,7 +16,7 @@ The Met Collection API (/v1.1/search + /v1/objects)
   data/gallery/{manifest.json, attribution.csv, thumbs/*.webp}   [COMMITTED, 1.86 MiB]
 
 [One-time isolated export, no PyTorch in uv.lock]
-torchvision MobileNetV3-Large (IMAGENET1K_V2, BSD-3-Clause)
+torchvision MobileNetV3-Large (IMAGENET1K_V2, see THIRD_PARTY_NOTICES.md)
         │  scripts/export_backbone.py --arch mobilenet_v3_large --precision fp16
         ▼
   artifacts/models/{mobilenet_v3_large_emb_fp16.onnx, model_card.json} [5.69 MiB]
@@ -92,3 +92,7 @@ Run offline gates: `uv sync --offline --frozen && uv run --offline lensfind veri
 ## Client & Distribution Boundary
 
 The web frontend, visual design, screenshot capture, CI workflows, containerization, and public release belong to the lead after acceptance of `feat/analytics`. Frontend consumers should call `GET /meta` once at boot for class lists, filter facets, model IDs, model card, and upload limits, and display `item.attribution` + `item.object_url` alongside every thumbnail.
+
+## Product runtime
+
+The production entry point serve.py mounts the Vite build after the API routes. The client cancels outdated requests, shows failures with a retry action and derives its downloadable tables from the response. Browser tests use a temporary loopback service. The container uses a separate Node build stage and runs the Python application as a non-root user.

@@ -11,7 +11,7 @@
 
 - **Model:** torchvision `MobileNetV3-Large` (`MobileNet_V3_Large_Weights.IMAGENET1K_V2`), convolutional feature trunk up to global average pooling (`960`-d embedding; classification head removed).
 - **Source:** PyTorch `torchvision` (`https://github.com/pytorch/vision`)
-- **License:** BSD 3-Clause License
+- **Software license** — [BSD 3-Clause](TORCHVISION-LICENSE.txt). See the [pretrained model notice](https://docs.pytorch.org/vision/stable/models.html) for possible separate terms for pretrained weights and training data. Check suitability for your use. The Met's CC0 dedication applies to the selected collection objects.
 - **License URL:** https://github.com/pytorch/vision/blob/main/LICENSE
 - **Distribution:** Exported once to ONNX (`artifacts/models/mobilenet_v3_large_emb_fp16.onnx`) with FP32 I/O and FP16 internal weights; SHA-256 and preprocessing details are recorded in `artifacts/models/model_card.json`.
 

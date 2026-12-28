@@ -38,7 +38,7 @@ Re-running `uv run python scripts/build_artifacts.py` reproduces the exact byte-
 
 2. **Pretrained Visual Embedding Backbone:**
    - **Model:** torchvision `MobileNetV3-Large` (`MobileNet_V3_Large_Weights.IMAGENET1K_V2`), convolutional trunk through global average pooling (`960-d` embedding; ImageNet 1000-class head removed).
-   - **License:** **BSD-3-Clause** (https://github.com/pytorch/vision/blob/main/LICENSE).
+   - **torchvision software license** (see THIRD_PARTY_NOTICES.md for the pretrained model) — **BSD-3-Clause** (https://github.com/pytorch/vision/blob/main/LICENSE).
    - **Export & Size:** Exported once via isolated `scripts/export_backbone.py` to `artifacts/models/mobilenet_v3_large_emb_fp16.onnx` (`5.69 MiB` / `5,969,532` bytes; FP32 I/O, FP16 internal weights; parity cosine `0.999977` vs PyTorch FP32 reference). Zero PyTorch dependency in `uv.lock`.
 
 3. **Runtime Dependencies:** Locked in `uv.lock` (`fastapi`, `uvicorn`, `pydantic`, `numpy`, `pillow`, `onnxruntime`, `python-multipart`, `requests`; dev group: `httpx`, `pytest`, `ruff`). See `THIRD_PARTY_NOTICES.md`.
@@ -229,3 +229,7 @@ uv run --offline uvicorn lensfind.service:app --host 127.0.0.1 --port 8000
 ## Handoff
 
 Branch `feat/analytics` contains the complete, verified, deterministic, offline analytical core and typed FastAPI backend (`lensfind.service:app`). Ready for lead review and subsequent web UI construction (consume `/meta`, `/gallery`, `/samples`, `/thumbnails/{id}`, `/eda`, `/evaluation`, `/search/sample`, and `/search/upload`), screenshots, CI, and deployment.
+
+## Product handoff · December 2026
+
+The lead integrated the interactive client in web/ after independent checks of the analytical branch. Browser tests exercise the built client on desktop and phone against FastAPI. Use README.md for Docker, exports and startup. This supersedes preliminary notes assigning the interface to a future owner.
